@@ -7,7 +7,7 @@ const APP_URL = '';
 const TEXT = {
   en: {
     title: 'FluentScore Open: free IELTS practice out loud', theme: 'Theme', menu: 'Menu', wave: 'Voice trace', listen: 'Play', answer: 'Answer',
-    nav_try: 'Try it', nav_inside: 'What is inside', nav_open: 'Open project', nav_about: 'About', nav_news: 'News', login: 'Sign in',
+    nav_try: 'Try it', nav_inside: 'What is inside', nav_open: 'Open project', nav_contact: 'Contact', nav_news: 'News', login: 'Sign in',
     h1: 'Practise IELTS out loud', lead: 'Answer the questions, listen back and see what to fix. Speaking, Listening, Reading and Writing in the exam format.',
     cta: 'Try a few tasks', cta2: 'Source code', hero_note: 'The recorder on this page is real. The recording stays in your browser and is not sent anywhere.',
     card: 'Another card', share: 'Speech in the recording', pauses: 'Pauses over 1 second',
@@ -24,14 +24,13 @@ const TEXT = {
     op3_h: 'Your data stays yours', op3_a: 'Download everything as one file', op3_b: 'Delete your account in one step', op3_c: 'Interface in Kazakh, Russian and English',
     op_code: 'Source code on GitHub', op_privacy: 'Privacy notice', op_lic: 'The code is open under AGPL-3.0 and the learning materials under CC BY-SA 4.0. Any school or university can run its own copy.',
     code_short: 'Source code', licence: 'Code: AGPL-3.0. Learning materials: CC BY-SA 4.0.',
-    ab_h: 'Who makes it', founder: 'Ashirali-Dulat Kopbergen', role: 'Founder and developer', ab_p: 'FluentScore started in Almaty in February 2025 as a Speaking trainer. Now it covers all four parts of the exam, and since December 2026 it is open source as FluentScore Open.', ab_link: 'History of the project and slides',
-    ct_h: 'Write to us', f_name: 'Name', f_text: 'Message', f_send: 'Open an email', f_note: 'Your mail app will open with the message ready.', city: 'Almaty',
+    ct_h: 'Write to us', ct_p: 'Questions, ideas or a mistake in a task: write to us and we will reply.', f_name: 'Name', f_text: 'Message', f_send: 'Open an email', f_note: 'Your mail app will open with the message ready.', city: 'Almaty',
     legal: 'FluentScore is not affiliated with the owners of IELTS: the British Council, IDP and Cambridge University Press & Assessment. The voice in the Listening example is synthetic (Piper, VCTK corpus, CC BY 4.0).',
     news_h: 'News', pres: 'Project slides, 2025', video: 'Video of the first version', prev: 'Back', next: 'Next'
   },
   kk: {
     title: 'FluentScore Open: IELTS-ке тегін дауыстап дайындық', theme: 'Тақырып', menu: 'Мәзір', wave: 'Дауыс жолағы', listen: 'Тыңдау', answer: 'Жауап',
-    nav_try: 'Байқап көру', nav_inside: 'Ішінде не бар', nav_open: 'Ашық жоба', nav_about: 'Жоба туралы', nav_news: 'Жаңалықтар', login: 'Кіру',
+    nav_try: 'Байқап көру', nav_inside: 'Ішінде не бар', nav_open: 'Ашық жоба', nav_contact: 'Байланыс', nav_news: 'Жаңалықтар', login: 'Кіру',
     h1: 'IELTS-ке дауыстап дайындал', lead: 'Сұрақтарға жауап бер, өзіңді тыңда, нені түзету керегін көр. Speaking, Listening, Reading және Writing емтихан форматында.',
     cta: 'Бірнеше тапсырма шешу', cta2: 'Бастапқы код', hero_note: 'Бұл беттегі диктофон нағыз жұмыс істейді. Жазба браузеріңде қалады, ешқайда жіберілмейді.',
     card: 'Басқа карточка', share: 'Жазбадағы сөйлеу', pauses: '1 секундтан ұзақ кідіріс',
@@ -48,8 +47,7 @@ const TEXT = {
     op3_h: 'Деректерің өзіңде', op3_a: 'Бәрін бір файлмен жүктеп алу', op3_b: 'Аккаунтты бір қадаммен жою', op3_c: 'Қазақ, орыс және ағылшын тіліндегі интерфейс',
     op_code: 'GitHub-тағы бастапқы код', op_privacy: 'Құпиялылық саясаты', op_lic: 'Код AGPL-3.0, оқу материалдары CC BY-SA 4.0 лицензиясымен ашық. Кез келген мектеп немесе университет өз көшірмесін іске қоса алады.',
     code_short: 'Бастапқы код', licence: 'Код: AGPL-3.0. Оқу материалдары: CC BY-SA 4.0.',
-    ab_h: 'Мұны кім жасайды', founder: 'Әшірәлі-Дулат Көпберген', role: 'Негізін қалаушы және әзірлеуші', ab_p: 'FluentScore 2025 жылдың ақпанында Алматыда Speaking тренажёры ретінде басталды. Енді онда емтиханның төрт бөлімі де бар, ал 2026 жылдың желтоқсанынан бастап ол FluentScore Open ретінде ашық.', ab_link: 'Жоба тарихы және слайдтар',
-    ct_h: 'Бізге жазу', f_name: 'Аты', f_text: 'Хабарлама', f_send: 'Хатты ашу', f_note: 'Дайын хатпен поштаң ашылады.', city: 'Алматы',
+    ct_h: 'Бізге жазу', ct_p: 'Сұрақ, идея немесе тапсырмадағы қате болса, жаз, жауап береміз.', f_name: 'Аты', f_text: 'Хабарлама', f_send: 'Хатты ашу', f_note: 'Дайын хатпен поштаң ашылады.', city: 'Алматы',
     legal: 'FluentScore IELTS емтиханының иелерімен байланысты емес: British Council, IDP және Cambridge University Press & Assessment. Listening мысалындағы дауыс синтезделген (Piper, VCTK корпусы, CC BY 4.0).',
     news_h: 'Жаңалықтар', pres: 'Жоба слайдтары, 2025', video: 'Бірінші нұсқаның видеосы', prev: 'Артқа', next: 'Келесі'
   }
