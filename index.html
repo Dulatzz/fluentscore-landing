@@ -1,347 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FluentScore — ИИ-наставник для IELTS</title>
-  <meta name="description" content="Инновационная платформа для подготовки к IELTS с искусственным интеллектом. Мгновенная оценка Speaking и персонализированное обучение.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FluentScore Open: бесплатная подготовка к IELTS вслух</title>
+  <meta name="description" content="Бесплатная подготовка к IELTS с открытым кодом. Отвечай вслух, слушай себя и смотри, что исправить. Speaking, Listening, Reading и Writing в формате экзамена.">
+  <meta property="og:title" content="FluentScore Open: бесплатная подготовка к IELTS вслух">
+  <meta property="og:description" content="Speaking, Listening, Reading и Writing в формате экзамена. Попробовать можно прямо на странице.">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="stylesheet" href="styles.css">
-  <script src="scripts.js" defer></script>
+  <script>(function () { try { var t = localStorage.getItem('theme'); document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {} })();</script>
 </head>
 <body>
-
-  <!-- ── Navbar ── -->
-  <nav class="navbar">
-    <div class="container">
-      <a href="#" class="logo">
-        <img src="./images/logo.jpg" alt="FluentScore">
-        <span>FluentScore</span>
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="#home">Главная</a></li>
-        <li><a href="#features">Возможности</a></li>
-        <li><a href="#how-it-works">Как работает</a></li>
-        <li><a href="#about-project">О проекте</a></li>
-        <li><a href="#pricing">Тарифы</a></li>
-        <li><a href="#team">Команда</a></li>
-        <li><a href="#contact">Контакты</a></li>
-        <li><a href="news.html">Новости</a></li>
-      </ul>
-
-      <div class="language-switcher">
-        <button onclick="changeLanguage('kk')">Қаз</button>
-        <button onclick="changeLanguage('ru')">Рус</button>
-        <button onclick="changeLanguage('en')">Eng</button>
-      </div>
-
-      <div class="mobile-menu-btn">
-        <i class="fas fa-bars"></i>
-      </div>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="#home"><img src="mark.svg" width="30" height="30" alt=""><span>FluentScore</span></a>
+    <nav class="nav" id="nav">
+      <a href="#try" data-i18n="nav_try">Попробовать</a>
+      <a href="#inside" data-i18n="nav_inside">Что внутри</a>
+      <a href="#open" data-i18n="nav_open">Открытый проект</a>
+      <a href="#team" data-i18n="nav_about">О проекте</a>
+      <a href="news.html" data-i18n="nav_news">Новости</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Language"><button data-lang="kk">KK</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      <button class="icon" id="theme" aria-label="Тема" data-i18n-label="theme"></button>
+      <a class="btn login" data-app hidden data-i18n="login">Войти</a>
+      <button class="icon burger" id="burger" aria-label="Меню" data-i18n-label="menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-  </nav>
+  </div></header>
 
-  <!-- ── Hero ── -->
-  <header id="home" class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <i class="fas fa-bolt"></i>
-          <span id="hero-badge">ИИ-платформа для IELTS</span>
+  <main>
+    <section class="hero" id="home"><div class="wrap">
+      <div>
+        <h1 data-i18n="h1">Готовься к IELTS вслух</h1>
+        <p class="lead" data-i18n="lead">Отвечай на вопросы, слушай себя и смотри, что исправить. Speaking, Listening, Reading и Writing в формате экзамена.</p>
+        <div class="row">
+          <a class="btn main" href="#try" data-i18n="cta">Решить пару заданий</a>
+          <a class="btn" href="https://github.com/Dulatzz/FluentScore" target="_blank" rel="noopener" data-i18n="cta2">Исходный код</a>
         </div>
-        <h1 id="title">FluentScore</h1>
-        <p id="subtitle" class="lead">Инновационная платформа для подготовки к IELTS</p>
-        <div class="hero-actions">
-          <a href="#pricing" class="cta-button">
-            <i class="fas fa-rocket"></i>
-            Начать обучение
-          </a>
-          <a href="#how-it-works" class="cta-secondary">
-            Как это работает →
-          </a>
-        </div>
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <div class="hero-stat-value">98%</div>
-            <div class="hero-stat-label" id="stat-accuracy">Точность оценки</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value">3x</div>
-            <div class="hero-stat-label" id="stat-speed">Быстрее обычного</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value">24/7</div>
-            <div class="hero-stat-label" id="stat-availability">Доступность</div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-image">
-        <img src="./images/hero-image.png" alt="FluentScore платформа">
-      </div>
-    </div>
-  </header>
-
-  <!-- ── Features ── -->
-  <section id="features" class="features">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow" id="features-eyebrow">Возможности</div>
-        <h2 id="features-title">Наши преимущества</h2>
-        <p id="features-desc">Всё необходимое для успешной сдачи IELTS в одном месте</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🤖</div>
-          <h3 id="1i">ИИ-анализ речи</h3>
-          <p id="2i">Мгновенная оценка вашего Speaking с детальными рекомендациями по каждому критерию IELTS</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📈</div>
-          <h3 id="3i">Прогноз балла</h3>
-          <p id="4i">Точное предсказание вашего результата на реальном экзамене IELTS на основе анализа речи</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🎯</div>
-          <h3 id="5i">Персонализация</h3>
-          <p id="6i">Индивидуальная программа обучения, адаптированная под ваши слабые места и цели</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── How it works ── -->
-  <section id="how-it-works" class="how-it-works">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow" id="hiw-eyebrow">Процесс</div>
-        <h2 id="how-it-works-title">Как это работает?</h2>
-        <p id="hiw-desc">Три простых шага к улучшению вашего IELTS балла</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="step-number">1</div>
-          <h3 id="1j">Запишите свою речь</h3>
-          <p id="2j">Отвечайте на вопросы, аналогичные экзаменационным, прямо в браузере</p>
-        </div>
-        <div class="step">
-          <div class="step-number">2</div>
-          <h3 id="3j">Получите анализ</h3>
-          <p id="4j">Наш ИИ оценит вашу речь по всем критериям IELTS за секунды</p>
-        </div>
-        <div class="step">
-          <div class="step-number">3</div>
-          <h3 id="5j">Улучшайте результат</h3>
-          <p id="6j">Следуйте персонализированным рекомендациям и отслеживайте прогресс</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── About project ── -->
-  <section id="about-project" class="about-project">
-    <div class="container">
-      <div class="section-header">
-       <div class="section-eyebrow" id="about-eyebrow">О проекте</div>
-        <h2 id="about-project-title">О проекте</h2>
-       <p id="about-desc">Посмотрите нашу презентацию и слайды</p>
-      </div>
-      <div class="video-container">
-        <video controls width="100%">
-            <source src="./videos/presentation.mp4" type="video/mp4">
-            Ваш браузер не поддерживает видео.
-        </video>
+        <p class="small muted" data-i18n="hero_note">Диктофон на этой странице настоящий. Запись остаётся в твоём браузере и никуда не отправляется.</p>
       </div>
 
-      <hr class="full-width-line" />
+      <div class="rec" id="rec">
+        <div class="cue" id="cue" lang="en"></div>
+        <div class="state"><span id="recState" role="status"></span><b class="num" id="recTime">0:30</b></div>
+        <div class="trace" id="trace"><canvas id="wave" role="img" data-i18n-label="wave" aria-label="Дорожка голоса"></canvas></div>
+        <p class="warn" id="recWarn" role="alert" hidden></p>
+        <div class="row">
+          <button class="btn gold" id="recGo"></button>
+          <button class="btn ghost" id="recPlay" hidden></button>
+          <button class="btn ghost" id="recCard" data-i18n="card">Другая карточка</button>
+        </div>
+        <dl class="facts" id="facts" hidden>
+          <div><dt data-i18n="share">Речь в записи</dt><dd class="num" id="fShare"></dd></div>
+          <div><dt data-i18n="pauses">Пауз дольше секунды</dt><dd class="num" id="fPauses"></dd></div>
+        </dl>
+        <audio id="recAudio" hidden></audio>
+      </div>
+    </div></section>
 
-      <div class="slider-wrapper">
-        <button id="prevBtn" class="slider-button"><i class="fas fa-chevron-left"></i></button>
-        <div class="slider-container">
-          <img id="sliderImage" src="./images/1.jpg" alt="Слайд презентации">
+    <section class="band" id="try"><div class="wrap">
+      <div class="head"><h2 data-i18n="try_h">Три задания без регистрации</h2><p class="lead" data-i18n="try_p">Так выглядят упражнения внутри. Ответ проверяется сразу.</p></div>
+      <div class="sheet try">
+        <div class="tabs" role="tablist">
+          <button role="tab" id="t-reading" aria-controls="p-reading" aria-selected="true">Reading</button>
+          <button role="tab" id="t-listening" aria-controls="p-listening" aria-selected="false" tabindex="-1">Listening</button>
+          <button role="tab" id="t-writing" aria-controls="p-writing" aria-selected="false" tabindex="-1">Writing</button>
         </div>
-        <button id="nextBtn" class="slider-button"><i class="fas fa-chevron-right"></i></button>
+        <div class="panel" role="tabpanel" id="p-reading" aria-labelledby="t-reading">
+          <p class="text" lang="en">At the beginning of this century the saiga was close to disappearing. Because hunters killed males for their horns, the remaining females could not all find a mate, which made recovery even slower.</p>
+          <div class="q" data-choice="1">
+            <p lang="en">Both males and females were hunted for their horns.</p>
+            <button class="opt"><b>A</b>TRUE</button><button class="opt"><b>B</b>FALSE</button><button class="opt"><b>C</b>NOT GIVEN</button>
+            <p class="why" hidden role="status" data-i18n="why_reading">FALSE. В тексте сказано, что из-за рогов убивали самцов.</p>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-listening" aria-labelledby="t-listening" hidden>
+          <div class="q">
+            <div class="player"><button class="go" id="play" aria-label="Слушать" data-i18n-label="listen"></button><div class="track"><i id="playAt"></i></div><span class="num" id="playTime">0:00</span></div>
+            <p class="small muted" data-i18n="listen_note">Отрывок 12 секунд. На экзамене запись звучит один раз.</p>
+            <audio id="sample" src="audio/sample.mp3" preload="none"></audio>
+          </div>
+          <form class="q" id="gap">
+            <p lang="en">Length of hire: ___ days</p>
+            <div class="gap"><input type="text" autocomplete="off" aria-label="Ответ" data-i18n-label="answer"><button class="btn" data-i18n="check">Проверить</button></div>
+            <p class="why" hidden role="status"></p>
+          </form>
+        </div>
+        <div class="panel" role="tabpanel" id="p-writing" aria-labelledby="t-writing" hidden>
+          <div class="q"><p data-i18n="spot">Нажми на часть, которую надо исправить</p><p class="text muted" data-i18n="spot_note">Артикли и исчисляемые существительные: одна из тем «Подготовки».</p></div>
+          <div class="q" data-spot="1">
+            <p class="parts" lang="en"><button>Scientists need</button> <button>more equipments</button> <button>to carry out</button> <button>this research.</button></p>
+            <p class="why" hidden role="status" data-i18n="why_writing">Equipment неисчисляемое: more equipment.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </div></section>
 
-  <!-- ── Pricing ── -->
-  <section id="pricing" class="pricing">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow" id="pricing-eyebrow">Тарифы</div>
-        <h2 id="pricing-title">Тарифные планы</h2>
-        <p id="pricing-desc">Выберите план, подходящий вашим целям</p>
+    <section id="inside"><div class="wrap">
+      <div class="head"><h2 data-i18n="in_h">Что внутри</h2></div>
+      <div class="inside">
+        <div class="list" id="list">
+          <button data-shot="speaking" aria-pressed="true"><b>Speaking</b><span data-i18n="in_speaking">Три части экзамена, минута на подготовку, живая волна голоса, паузы и темп речи.</span></button>
+          <button data-shot="listening" aria-pressed="false"><b>Listening</b><span data-i18n="in_listening">Диалоги и лекции в четырёх частях. После проверки открывается текст записи.</span></button>
+          <button data-shot="reading" aria-pressed="false"><b>Reading</b><span data-i18n="in_reading">Десять текстов с выделением маркером. Разбор каждого ответа.</span></button>
+          <button data-shot="writing" aria-pressed="false"><b>Writing</b><span data-i18n="in_writing">Task 1 с графиками и Task 2, счётчик слов, таймер, план.</span></button>
+          <button data-shot="study" aria-pressed="false"><b data-i18n="study">Подготовка</b><span data-i18n="in_study">Правила с упражнениями, тексты и рассказы с переводом слов по нажатию.</span></button>
+          <button data-shot="home" aria-pressed="false"><b data-i18n="progress">Прогресс</b><span data-i18n="in_home">Все попытки на шкале от 0 до 9 и твоя цель на ней.</span></button>
+        </div>
+        <div class="shot"><img id="shot" src="images/app/ru/speaking.webp" width="1280" height="800" alt="Speaking"></div>
       </div>
-      <div class="pricing-cards">
-        <div class="pricing-card">
-          <h3 id="1p">Базовый</h3>
-          <div class="price">$9.99<span id="2p">/месяц</span></div>
-          <ul>
-            <li id="3p">5 анализов речи в месяц</li>
-            <li id="4p">Базовые рекомендации</li>
-            <li id="5p">Прогноз балла</li>
-          </ul>
-          <a href="basic.html" target="_blank" class="pricing-cta" id="6p">Выбрать</a>
-        </div>
-        <div class="pricing-card popular">
-          <div class="popular-badge" id="7p">Популярный</div>
-          <h3 id="22p">Стандарт</h3>
-          <div class="price">$19.99<span id="8p">/месяц</span></div>
-          <ul>
-            <li id="9p">15 анализов речи в месяц</li>
-            <li id="10p">Подробные рекомендации</li>
-            <li id="11p">Прогноз балла + слабые места</li>
-            <li id="12p">Персональные упражнения</li>
-          </ul>
-          <a href="standard.html" target="_blank" class="pricing-cta" id="13p">Выбрать</a>
-        </div>
-        <div class="pricing-card">
-          <h3 id="14p">Премиум</h3>
-          <div class="price">$29.99<span id="15p">/месяц</span></div>
-          <ul>
-            <li id="16p">Неограниченное количество анализов</li>
-            <li id="17p">Расширенные рекомендации</li>
-            <li id="18p">Полный анализ слабых мест</li>
-            <li id="19p">Индивидуальная программа</li>
-            <li id="20p">Приоритетная поддержка</li>
-          </ul>
-          <a href="premium.html" target="_blank" class="pricing-cta" id="21p">Выбрать</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </div></section>
 
-  <section id="team" class="team">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-eyebrow" id="team-eyebrow">Команда</div>
-      <h2 id="team-title">Наша команда</h2>
-      <p id="team-desc">Профессионалы, стоящие за FluentScore</p>
-    </div>
-    <div class="team-members">
-      <div class="member-card">
-        <div class="member-top">
-          <img class="member-photo" src="./images/team2.jpg" alt="Әшірәлі-Дулат Көпберген">
-          <div>
-            <p class="member-name" id="3b">Әшірәлі-Дулат Көпберген</p>
-            <p class="member-role" id="4b">Founder · Developer</p>
-          </div>
-        </div>
-        <div class="member-body">
-          <div class="member-row">
-            <i class="fas fa-crown"></i>
-            <span class="label">Роль</span>
-            <span class="value">Founder & CEO</span>
-          </div>
-          <div class="member-row">
-            <i class="fas fa-code"></i>
-            <span class="label">Стек</span>
-            <span class="value">HTML, CSS, JavaScript</span>
-          </div>
-          <div class="member-row">
-            <i class="fas fa-envelope"></i>
-            <span class="label">Email</span>
-            <span class="value accent">dulatkopbergen@gmail.com</span>
-          </div>
-        </div>
-        <div class="member-footer">
-          <span class="member-tag">Founder</span>
-          <span class="member-tag">Developer</span>
-          <span class="member-tag">IELTS</span>
-          <span class="member-tag">Product</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- ── Contact ── -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <div class="section-header">
-      <div class="section-eyebrow" id="contact-eyebrow">Контакты</div>
-        <h2 id="contact-title">Контакты</h2>
-        <p id="contact-desc">Готовы ответить на любые вопросы</p>
-      </div>
-      <div class="contact-content">
-        <div class="contact-info">
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <p>Email: <a href="mailto:dulatkopbergen@gmail.com">dulatkopbergen@gmail.com</a></p>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-phone"></i></div>
-            <p id="1m">Телефон: +7 (747) 741-1067</p>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-            <p id="2m">Адрес: г. Алматы, Казахстан</p>
-          </div>
-          <div class="social-links">
-            <a href="https://t.me/fluentScore" target="_blank"><i class="fab fa-telegram"></i></a>
-            <a href="https://www.instagram.com/fluent.score/" target="_blank"><i class="fab fa-instagram"></i></a>
-          </div>
-        </div>
-        <div class="contact-form">
-          <input type="text" placeholder="Ваше имя" required>
-          <input type="email" placeholder="Ваш email" required>
-          <textarea placeholder="Ваше сообщение" required></textarea>
-          <button id="6m" type="submit">Отправить</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Footer ── -->
-  <footer>
-    <div class="container">
-      <div class="footer-content">
+    <section class="band" id="sample-section"><div class="wrap">
+      <div class="head"><h2 data-i18n="sm_h">Как выглядит разбор ответа</h2><p class="lead" data-i18n="sm_p">Пример. Нажми на подчёркнутое, чтобы увидеть исправление.</p></div>
+      <div class="sample">
         <div>
-          <div class="footer-logo">
-            <img src="./images/logo.jpg" alt="FluentScore">
-            <span>FluentScore</span>
-          </div>
-         <p class="footer-desc" id="footer-desc">Инновационная платформа для подготовки к IELTS с искусственным интеллектом. Мгновенная оценка и персонализированное обучение.</p>
-        <div class="footer-links">
-          <h4 id="1a">Ссылки</h4>
-          <ul>
-            <li><a id="2a" href="#home">Главная</a></li>
-            <li><a id="3a" href="#features">Возможности</a></li>
-            <li><a id="4a" href="#pricing">Тарифы</a></li>
-            <li><a id="5a" href="#team">Команда</a></li>
-            <li><a id="6a" href="#contact">Контакты</a></li>
+          <p class="say" lang="en" id="say">Well, um, the street I know best is the one <button data-fix="0">I grow up on</button>. It is quite narrow, and <button data-fix="1">there is old trees</button> on both sides. In the evening <button data-fix="2">everybody come out</button> to talk.</p>
+          <ul class="bars">
+            <li><span data-i18n="c1">Беглость и связность</span><i><b style="width:72.2%"></b></i><span class="num">6.5</span></li>
+            <li><span data-i18n="c2">Словарный запас</span><i><b style="width:66.7%"></b></i><span class="num">6.0</span></li>
+            <li><span data-i18n="c3">Грамматика</span><i><b style="width:61.1%"></b></i><span class="num">5.5</span></li>
+            <li><span data-i18n="c4">Произношение</span><i><b style="width:77.8%"></b></i><span class="num">7.0</span></li>
           </ul>
         </div>
-        <div class="footer-legal">
-          <h4 id="7a">Правовая информация</h4>
-          <ul>
-            <li><a id="8a" href="#">Политика конфиденциальности</a></li>
-            <li><a id="9a" href="#">Условия использования</a></li>
-            <li><a id="10a" href="#">Cookie-файлы</a></li>
-          </ul>
+        <div>
+          <div class="fix" id="fix" aria-live="polite"></div>
+          <p class="small muted" style="margin-top:18px" data-i18n="sm_note">Балл ставит модель Google Gemini по описанию критериев IELTS. Это ориентир для подготовки, а не официальный результат. Запись уходит в Google, только если ты сам разрешил разбор, и не хранится.</p>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p id="footer-text">&copy; 2025 FluentScore. Все права защищены.</p>
+    </div></section>
+
+    <section id="open"><div class="wrap">
+      <div class="head"><h2 data-i18n="op_h">Бесплатно и открыто</h2><p class="lead" data-i18n="op_p">FluentScore Open — цифровое общественное благо для цели ООН № 4 «Качественное образование». Без оплаты, рекламы и слежки.</p></div>
+      <div class="plans">
+        <div class="plan"><h3 data-i18n="op1_h">Бесплатно для всех</h3><ul class="ticks"><li data-i18n="op1_a">Все задания, полный экзамен и «Подготовка»</li><li data-i18n="op1_b">Без рекламы и платного доступа</li></ul></div>
+        <div class="plan pop"><h3 data-i18n="op2_h">AI только с твоего согласия</h3><ul class="ticks"><li data-i18n="op2_a">Разбор речи и эссе включаешь сам</li><li data-i18n="op2_b">Запись голоса не хранится</li><li data-i18n="op2_c">Под каждым баллом объяснение и кнопка «Оценка кажется неверной»</li></ul></div>
+        <div class="plan"><h3 data-i18n="op3_h">Твои данные у тебя</h3><ul class="ticks"><li data-i18n="op3_a">Скачать всё одним файлом</li><li data-i18n="op3_b">Удалить аккаунт в один шаг</li><li data-i18n="op3_c">Интерфейс на казахском, русском и английском</li></ul></div>
       </div>
-    </div>
-  </footer>
+      <div class="row open-links"><a class="btn main" href="https://github.com/Dulatzz/FluentScore" target="_blank" rel="noopener" data-i18n="op_code">Исходный код на GitHub</a><a class="btn" href="https://github.com/Dulatzz/FluentScore/blob/main/PRIVACY.md" target="_blank" rel="noopener" data-i18n="op_privacy">Политика приватности</a></div>
+      <p class="small muted open-note" data-i18n="op_lic">Код открыт по лицензии AGPL-3.0, учебные материалы — по CC BY-SA 4.0. Любая школа или университет может запустить свою копию.</p>
+    </div></section>
 
-  <script>
-    // Mobile menu
-    const menuBtn = document.querySelector('.mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
-    if (menuBtn) {
-      menuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
-      document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', () => navLinks.classList.remove('active'));
-      });
-    }
-  </script>
+    <section class="band" id="team"><div class="wrap two">
+      <div>
+        <h2 data-i18n="ab_h">Кто это делает</h2>
+        <div class="person"><div><h3 data-i18n="founder">Әшірәлі-Дулат Көпберген</h3><p class="muted" data-i18n="role">Основатель и разработчик</p></div></div>
+        <p class="lead" style="margin-top:24px" data-i18n="ab_p">FluentScore начался в Алматы в феврале 2025 года с тренажёра Speaking. Теперь в нём все четыре части экзамена, а с декабря 2026 года он открыт как FluentScore Open.</p>
+        <p style="margin-top:16px"><a href="news.html" data-i18n="ab_link">История проекта и презентация</a></p>
+      </div>
+      <div id="contact">
+        <h2 data-i18n="ct_h">Написать нам</h2>
+        <form class="form sheet" id="mail" style="margin-top:28px">
+          <label><span data-i18n="f_name">Имя</span><input name="name" autocomplete="name" required></label>
+          <label><span data-i18n="f_text">Сообщение</span><textarea name="text" rows="4" required></textarea></label>
+          <button class="btn main" data-i18n="f_send">Открыть письмо</button>
+          <p class="small muted" data-i18n="f_note">Откроется твоя почта с готовым письмом.</p>
+        </form>
+        <dl class="contacts">
+          <div><dt>Telegram</dt><dd><a href="https://t.me/fluentScore" target="_blank" rel="noopener">t.me/fluentScore</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/fluent.score/" target="_blank" rel="noopener">@fluent.score</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:dulatkopbergen@gmail.com">dulatkopbergen@gmail.com</a></dd></div>
+        </dl>
+      </div>
+    </div></section>
+  </main>
 
+  <footer><div class="wrap">
+    <div class="row"><a class="brand" href="#home"><img src="mark.svg" width="28" height="28" alt="">FluentScore</a><a href="https://github.com/Dulatzz/FluentScore" target="_blank" rel="noopener" data-i18n="code_short">Исходный код</a><a href="news.html" data-i18n="nav_news">Новости</a><a href="https://t.me/fluentScore" target="_blank" rel="noopener">Telegram</a></div>
+    <p data-i18n="legal">FluentScore не связан с владельцами экзамена IELTS: British Council, IDP и Cambridge University Press &amp; Assessment. Голос в примере Listening синтезирован (Piper, корпус VCTK, CC BY 4.0).</p>
+    <p data-i18n="licence">Код: AGPL-3.0. Учебные материалы: CC BY-SA 4.0.</p>
+    <p>© <span id="year">2026</span> FluentScore, <span data-i18n="city">Алматы</span></p>
+  </div></footer>
+  <script src="scripts.js"></script>
 </body>
 </html>

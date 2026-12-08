@@ -1,448 +1,310 @@
-const translations = {
-    "kk": {
-        "title": "FluentScore",
-        "subtitle": "IELTS дайындауға арналған инновациялық платформа",
-        "features-title": "Біздің артықшылықтарымыз",
-        "how-it-works-title": "Бұл қалай жұмыс істейді?",
-        "cta-secondary": "Бұл қалай жұмыс істейді →",
-        "about-project-title": "Жоба туралы",
-        "pricing-title": "Баға жоспары",
-        "team-title": "Біздің команда",
-        "contact-title": "Байланыс",
-        "footer-text": "© 2025 FluentScore. Барлық құқықтар қорғалған.",
-        "nav-home": "Басты",
-        "nav-features": "Мүмкіндіктер",
-        "nav-how-it-works": "Қалай жұмыс істейді",
-        "nav-pricing": "Тарифтер",
-        "nav-about": "Жоба туралы",
-        "nav-team": "Команда",
-        "nav-contact": "Байланыс",
-        "nav-news": "Жаңалықтар",
-        "cta-button": "Оқуды бастау",
-        "hero-badge": "IELTS үшін ЖИ-платформа",
-        "stat-accuracy": "Бағалау дәлдігі",
-        "stat-speed": "Әдеттегіден жылдамырақ",
-        "stat-availability": "Қолжетімділік",
-        "features-eyebrow": "Мүмкіндіктер",
-        "features-desc": "IELTS тапсыруға қажеттінің бәрі бір жерде",
-        "hiw-eyebrow": "Процесс",
-        "hiw-desc": "IELTS балыңызды жақсартудың үш қарапайым қадамы",
-        "about-eyebrow": "Жоба туралы",
-        "about-desc": "Біздің презентациямыз бен слайдтарды қараңыз",
-        "pricing-eyebrow": "Тарифтер",
-        "pricing-desc": "Мақсатыңызға сай жоспарды таңдаңыз",
-        "team-eyebrow": "Команда",
-        "team-desc": "FluentScore артындағы мамандар",
-        "contact-eyebrow": "Байланыс",
-        "contact-desc": "Кез келген сұраққа жауап беруге дайынбыз",
-        "footer-desc": "ЖИ бар IELTS-ке дайындалуға арналған инновациялық платформа.",
-        "1i": "AI сөйлеуді талдау",
-        "2i": "Сіздің сөйлеуіңізді егжей-тегжейлі ұсыныстармен жедел бағалау",
-        "3i": "Ұпайларды болжау",
-        "4i": "Нақты IELTS емтиханындағы нәтижеңізді дәл болжау",
-        "5i": "Даралау",
-        "6i": "Сіздің әлсіз жақтарыңызға негізделген теңшелген оқу бағдарламасы",
-        "1j": "Өз сөзіңізді жазыңыз",
-        "2j": "Емтихан сұрақтарына ұқсас сұрақтарға жауап беріңіз",
-        "3j": "Талдау алыңыз",
-        "4j": "Біздің AI сіздің сөйлеуіңізді IELTS критерийлері бойынша бағалайды",
-        "5j": "Нәтижені жақсарту",
-        "6j": "Жеке нұсқауларды орындаңыз",
-        "1p": "Негізгі",
-        "2p": "/ай",
-        "3p": "Айына 5 сөйлеу талдауы",
-        "4p": "Негізгі ұсыныстар",
-        "5p": "Балл болжамы",
-        "6p": "Таңдау",
-        "7p": "Танымал",
-        "8p": "/ай",
-        "9p": "Айына 15 сөйлеу талдауы",
-        "10p": "Толық ұсыныстар",
-        "11p": "Балл болжамы + әлсіз жақтар",
-        "12p": "Жеке жаттығулар",
-        "13p": "Таңдау",
-        "14p": "Премиум",
-        "15p": "/ай",
-        "16p": "Шексіз талдаулар",
-        "17p": "Кеңейтілген ұсыныстар",
-        "18p": "Әлсіз жақтарын толық талдау",
-        "19p": "Жеке бағдарлама",
-        "20p": "Басым қолдау",
-        "21p": "Таңдау",
-        "22p": "Стандарт",
-        "1b": "Ақжол Қадырбаев",
-        "2b": "Тең құрылтайшы, Әзірлеуші",
-        "3b": "Әшірәлі-Дулат Көпберген",
-        "4b": "Негізін қалаушы, Әзірлеуші",
-        "1m": "Телефон: +7 (747) 741-1067",
-        "2m": "Мекен-жайы: Алматы қ., Қазақстан",
-        "6m": "Жіберу",
-        "1a": "Сілтемелер",
-        "2a": "Басты",
-        "3a": "Мүмкіндіктер",
-        "4a": "Тарифтер",
-        "5a": "Команда",
-        "6a": "Байланыстар",
-        "7a": "Құқықтық ақпарат",
-        "8a": "Құпиялылық саясаты",
-        "9a": "Пайдалану шарттары",
-        "10a": "Cookie-файлдар",
-    },
-    "ru": {
-        "title": "FluentScore",
-        "subtitle": "Инновационная платформа для подготовки к IELTS",
-        "features-title": "Наши преимущества",
-        "how-it-works-title": "Как это работает?",
-        "cta-secondary": "Как это работает →",
-        "about-project-title": "О проекте",
-        "pricing-title": "Тарифные планы",
-        "team-title": "Наша команда",
-        "contact-title": "Контакты",
-        "footer-text": "© 2025 FluentScore. Все права защищены.",
-        "nav-home": "Главная",
-        "nav-features": "Возможности",
-        "nav-how-it-works": "Как это работает",
-        "nav-pricing": "Тарифы",
-        "nav-about": "О проекте",
-        "nav-team": "Команда",
-        "nav-contact": "Контакты",
-        "nav-news": "Новости",
-        "cta-button": "Начать обучение",
-        "hero-badge": "ИИ-платформа для IELTS",
-        "stat-accuracy": "Точность оценки",
-        "stat-speed": "Быстрее обычного",
-        "stat-availability": "Доступность",
-        "features-eyebrow": "Возможности",
-        "features-desc": "Всё необходимое для успешной сдачи IELTS в одном месте",
-        "hiw-eyebrow": "Процесс",
-        "hiw-desc": "Три простых шага к улучшению вашего IELTS балла",
-        "about-eyebrow": "О проекте",
-        "about-desc": "Посмотрите нашу презентацию и слайды",
-        "pricing-eyebrow": "Тарифы",
-        "pricing-desc": "Выберите план, подходящий вашим целям",
-        "team-eyebrow": "Команда",
-        "team-desc": "Профессионалы, стоящие за FluentScore",
-        "contact-eyebrow": "Контакты",
-        "contact-desc": "Готовы ответить на любые вопросы",
-        "footer-desc": "Инновационная платформа для подготовки к IELTS с искусственным интеллектом. Мгновенная оценка и персонализированное обучение.",
-        "1i": "ИИ-анализ речи",
-        "2i": "Мгновенная оценка вашего Speaking с детальными рекомендациями",
-        "3i": "Прогноз балла",
-        "4i": "Точное предсказание вашего результата на реальном экзамене IELTS",
-        "5i": "Персонализация",
-        "6i": "Индивидуальная программа обучения на основе ваших слабых мест",
-        "1j": "Запишите свою речь",
-        "2j": "Отвечайте на вопросы, аналогичные экзаменационным",
-        "3j": "Получите анализ",
-        "4j": "Наш ИИ оценит вашу речь по критериям IELTS",
-        "5j": "Улучшайте результат",
-        "6j": "Следуйте персонализированным рекомендациям",
-        "1p": "Базовый",
-        "2p": "/месяц",
-        "3p": "5 анализов речи в месяц",
-        "4p": "Базовые рекомендации",
-        "5p": "Прогноз балла",
-        "6p": "Выбрать",
-        "7p": "Популярный",
-        "8p": "/месяц",
-        "9p": "15 анализов речи в месяц",
-        "10p": "Подробные рекомендации",
-        "11p": "Прогноз балла + слабые места",
-        "12p": "Персональные упражнения",
-        "13p": "Выбрать",
-        "14p": "Премиум",
-        "15p": "/месяц",
-        "16p": "Неограниченное количество анализов",
-        "17p": "Расширенные рекомендации",
-        "18p": "Полный анализ слабых мест",
-        "19p": "Индивидуальная программа",
-        "20p": "Приоритетная поддержка",
-        "21p": "Выбрать",
-        "22p": "Стандарт",
-        "1b": "Ақжол Кадырбаев",
-        "2b": "Сооснователь, Разработчик",
-        "3b": "Аширали-Дулат Копберген",
-        "4b": "Основатель, Разработчик",
-        "1m": "Телефон: +7 (747) 741-1067",
-        "2m": "Адрес: г. Алматы, Казахстан",
-        "6m": "Отправить",
-        "1a": "Ссылки",
-        "2a": "Главная",
-        "3a": "Возможности",
-        "4a": "Тарифы",
-        "5a": "Команда",
-        "6a": "Контакты",
-        "7a": "Правовая информация",
-        "8a": "Политика конфиденциальности",
-        "9a": "Условия использования",
-        "10a": "Cookie-файлы",
-    },
-    "en": {
-        "title": "FluentScore",
-        "subtitle": "Innovative platform for IELTS preparation",
-        "features-title": "Our Features",
-        "how-it-works-title": "How It Works",
-        "cta-secondary": "How it works →",
-        "about-project-title": "About Project",
-        "pricing-title": "Pricing Plans",
-        "team-title": "Our Team",
-        "contact-title": "Contact Us",
-        "footer-text": "© 2025 FluentScore. All rights reserved.",
-        "nav-home": "Home",
-        "nav-features": "Features",
-        "nav-how-it-works": "How It Works",
-        "nav-pricing": "Pricing",
-        "nav-about": "About",
-        "nav-team": "Team",
-        "nav-contact": "Contact",
-        "nav-news": "News",
-        "cta-button": "Start Learning",
-        "hero-badge": "AI platform for IELTS",
-        "stat-accuracy": "Assessment accuracy",
-        "stat-speed": "Faster than usual",
-        "stat-availability": "Availability",
-        "features-eyebrow": "Features",
-        "features-desc": "Everything you need to ace IELTS in one place",
-        "hiw-eyebrow": "Process",
-        "hiw-desc": "Three simple steps to improve your IELTS score",
-        "about-eyebrow": "About project",
-        "about-desc": "Watch our presentation and slides",
-        "pricing-eyebrow": "Pricing",
-        "pricing-desc": "Choose the plan that fits your goals",
-        "team-eyebrow": "Team",
-        "team-desc": "The professionals behind FluentScore",
-        "contact-eyebrow": "Contact",
-        "contact-desc": "Ready to answer any questions",
-        "footer-desc": "Innovative AI-powered platform for IELTS preparation. Instant assessment and personalized learning.",
-        "1i": "AI speech analysis",
-        "2i": "Instant assessment of your Speaking with detailed recommendations",
-        "3i": "Score prediction",
-        "4i": "Accurate prediction of your result in the real IELTS exam",
-        "5i": "Personalization",
-        "6i": "Customized training program based on your weaknesses",
-        "1j": "Write down your speech",
-        "2j": "Answer questions similar to exam questions",
-        "3j": "Get an analysis",
-        "4j": "Our AI will evaluate your speech according to IELTS criteria",
-        "5j": "Improve the result",
-        "6j": "Follow personalized recommendations",
-        "1p": "Basic",
-        "2p": "/month",
-        "3p": "5 speech analyses per month",
-        "4p": "Basic recommendations",
-        "5p": "Score forecast",
-        "6p": "Select",
-        "7p": "Popular",
-        "8p": "/month",
-        "9p": "15 speech analyses per month",
-        "10p": "Detailed recommendations",
-        "11p": "Score forecast + weaknesses",
-        "12p": "Personal exercises",
-        "13p": "Select",
-        "14p": "Premium",
-        "15p": "/month",
-        "16p": "Unlimited number of analyses",
-        "17p": "Extended recommendations",
-        "18p": "Full analysis of weaknesses",
-        "19p": "Individual program",
-        "20p": "Priority support",
-        "21p": "Select",
-        "22p": "Standard",
-        "1b": "Akzhol Kadyrbayev",
-        "2b": "Co-founder, Developer",
-        "3b": "Ashirali-Dulat Kopbergen",
-        "4b": "Founder, Developer",
-        "1m": "Phone number: +7 (747) 741-1067",
-        "2m": "Address: Almaty, Kazakhstan",
-        "6m": "Send",
-        "1a": "Links",
-        "2a": "Home",
-        "3a": "Features",
-        "4a": "Rates",
-        "5a": "Team",
-        "6a": "Contacts",
-        "7a": "Legal Information",
-        "8a": "Privacy Policy",
-        "9a": "Terms of Use",
-        "10a": "Cookies",
-    }
+'use strict';
+
+/** Address of the app. While it is empty, the "Sign in" button is hidden. */
+const APP_URL = '';
+
+// Russian is written in the pages; English and Kazakh are here.
+const TEXT = {
+  en: {
+    title: 'FluentScore Open: free IELTS practice out loud', theme: 'Theme', menu: 'Menu', wave: 'Voice trace', listen: 'Play', answer: 'Answer',
+    nav_try: 'Try it', nav_inside: 'What is inside', nav_open: 'Open project', nav_about: 'About', nav_news: 'News', login: 'Sign in',
+    h1: 'Practise IELTS out loud', lead: 'Answer the questions, listen back and see what to fix. Speaking, Listening, Reading and Writing in the exam format.',
+    cta: 'Try a few tasks', cta2: 'Source code', hero_note: 'The recorder on this page is real. The recording stays in your browser and is not sent anywhere.',
+    card: 'Another card', share: 'Speech in the recording', pauses: 'Pauses over 1 second',
+    try_h: 'Three tasks, no sign-up', try_p: 'This is what exercises look like inside. Answers are checked at once.',
+    why_reading: 'FALSE. The text says that males were killed for their horns.', listen_note: 'A 12-second extract. In the exam a recording is played once.', check: 'Check',
+    spot: 'Tap the part that should be changed', spot_note: 'Articles and countable nouns: one of the topics in Study.', why_writing: 'Equipment is uncountable: more equipment.',
+    in_h: 'What is inside', in_speaking: 'Three exam parts, a minute to prepare, a live voice trace, pauses and pace.', in_listening: 'Conversations and lectures in four parts. The text of the recording opens after checking.',
+    in_reading: 'Ten texts with highlighting. Every answer is explained.', in_writing: 'Task 1 with charts and Task 2, a word count, a timer and a plan.', study: 'Study', in_study: 'Rules with exercises, texts and stories with meanings at a tap.', progress: 'Progress', in_home: 'All attempts on the 0 to 9 scale, with your target on it.',
+    sm_h: 'What an analysis looks like', sm_p: 'An example. Tap the underlined words to see the correction.', c1: 'Fluency and coherence', c2: 'Vocabulary', c3: 'Grammar', c4: 'Pronunciation',
+    sm_note: 'The band is given by a Google Gemini model that follows the IELTS criteria. It is a guide for practice, not an official result. A recording goes to Google only if you allow the analysis, and it is not stored.',
+    op_h: 'Free and open', op_p: 'FluentScore Open is a digital public good for UN Sustainable Development Goal 4, Quality Education. No payment, no adverts, no tracking.',
+    op1_h: 'Free for everyone', op1_a: 'All tasks, the full exam and Study', op1_b: 'No adverts and no paid access',
+    op2_h: 'AI only with your consent', op2_a: 'You switch on speech and essay analysis yourself', op2_b: 'Voice recordings are not stored', op2_c: 'An explanation and a "The band looks wrong" button under every band',
+    op3_h: 'Your data stays yours', op3_a: 'Download everything as one file', op3_b: 'Delete your account in one step', op3_c: 'Interface in Kazakh, Russian and English',
+    op_code: 'Source code on GitHub', op_privacy: 'Privacy notice', op_lic: 'The code is open under AGPL-3.0 and the learning materials under CC BY-SA 4.0. Any school or university can run its own copy.',
+    code_short: 'Source code', licence: 'Code: AGPL-3.0. Learning materials: CC BY-SA 4.0.',
+    ab_h: 'Who makes it', founder: 'Ashirali-Dulat Kopbergen', role: 'Founder and developer', ab_p: 'FluentScore started in Almaty in February 2025 as a Speaking trainer. Now it covers all four parts of the exam, and since December 2026 it is open source as FluentScore Open.', ab_link: 'History of the project and slides',
+    ct_h: 'Write to us', f_name: 'Name', f_text: 'Message', f_send: 'Open an email', f_note: 'Your mail app will open with the message ready.', city: 'Almaty',
+    legal: 'FluentScore is not affiliated with the owners of IELTS: the British Council, IDP and Cambridge University Press & Assessment. The voice in the Listening example is synthetic (Piper, VCTK corpus, CC BY 4.0).',
+    news_h: 'News', pres: 'Project slides, 2025', video: 'Video of the first version', prev: 'Back', next: 'Next'
+  },
+  kk: {
+    title: 'FluentScore Open: IELTS-ке тегін дауыстап дайындық', theme: 'Тақырып', menu: 'Мәзір', wave: 'Дауыс жолағы', listen: 'Тыңдау', answer: 'Жауап',
+    nav_try: 'Байқап көру', nav_inside: 'Ішінде не бар', nav_open: 'Ашық жоба', nav_about: 'Жоба туралы', nav_news: 'Жаңалықтар', login: 'Кіру',
+    h1: 'IELTS-ке дауыстап дайындал', lead: 'Сұрақтарға жауап бер, өзіңді тыңда, нені түзету керегін көр. Speaking, Listening, Reading және Writing емтихан форматында.',
+    cta: 'Бірнеше тапсырма шешу', cta2: 'Бастапқы код', hero_note: 'Бұл беттегі диктофон нағыз жұмыс істейді. Жазба браузеріңде қалады, ешқайда жіберілмейді.',
+    card: 'Басқа карточка', share: 'Жазбадағы сөйлеу', pauses: '1 секундтан ұзақ кідіріс',
+    try_h: 'Тіркелусіз үш тапсырма', try_p: 'Ішіндегі жаттығулар осындай. Жауап бірден тексеріледі.',
+    why_reading: 'FALSE. Мәтінде мүйізі үшін аталықтары өлтірілгені айтылған.', listen_note: '12 секундтық үзінді. Емтиханда жазба бір рет ойнайды.', check: 'Тексеру',
+    spot: 'Түзету керек бөлігін бас', spot_note: 'Артикльдер және саналатын зат есімдер: «Дайындық» тақырыптарының бірі.', why_writing: 'Equipment саналмайды: more equipment.',
+    in_h: 'Ішінде не бар', in_speaking: 'Емтиханның үш бөлімі, дайындыққа бір минут, дауыс толқыны, кідірістер мен қарқын.', in_listening: 'Төрт бөлімдегі диалогтар мен дәрістер. Тексергеннен кейін жазба мәтіні ашылады.',
+    in_reading: 'Белгілеуге болатын он мәтін. Әр жауап түсіндіріледі.', in_writing: 'Графиктері бар Task 1 және Task 2, сөз санағышы, таймер, жоспар.', study: 'Дайындық', in_study: 'Жаттығулары бар ережелер, сөзін басып аударуға болатын мәтіндер мен әңгімелер.', progress: 'Прогресс', in_home: '0-ден 9-ға дейінгі шкаладағы барлық әрекет және мақсатың.',
+    sm_h: 'Жауап талдауы қандай болады', sm_p: 'Мысал. Түзетуін көру үшін асты сызылған сөздерді бас.', c1: 'Еркіндік және байланыс', c2: 'Сөздік қор', c3: 'Грамматика', c4: 'Айтылым',
+    sm_note: 'Баллды IELTS критерийлеріне сүйеніп Google Gemini моделі қояды. Бұл ресми нәтиже емес, дайындыққа арналған бағдар. Жазба Google-ға талдауға өзің рұқсат берсең ғана жіберіледі және сақталмайды.',
+    op_h: 'Тегін әрі ашық', op_p: 'FluentScore Open — БҰҰ-ның 4-тұрақты даму мақсатына («Сапалы білім») арналған цифрлық қоғамдық игілік. Төлемсіз, жарнамасыз, бақылаусыз.',
+    op1_h: 'Барлығына тегін', op1_a: 'Барлық тапсырма, толық емтихан және «Дайындық»', op1_b: 'Жарнама да, ақылы қолжетімділік те жоқ',
+    op2_h: 'AI тек сенің келісіміңмен', op2_a: 'Сөйлеу мен эссе талдауын өзің қосасың', op2_b: 'Дауыс жазбалары сақталмайды', op2_c: 'Әр балдың астында түсініктеме және «Баға қате сияқты» батырмасы',
+    op3_h: 'Деректерің өзіңде', op3_a: 'Бәрін бір файлмен жүктеп алу', op3_b: 'Аккаунтты бір қадаммен жою', op3_c: 'Қазақ, орыс және ағылшын тіліндегі интерфейс',
+    op_code: 'GitHub-тағы бастапқы код', op_privacy: 'Құпиялылық саясаты', op_lic: 'Код AGPL-3.0, оқу материалдары CC BY-SA 4.0 лицензиясымен ашық. Кез келген мектеп немесе университет өз көшірмесін іске қоса алады.',
+    code_short: 'Бастапқы код', licence: 'Код: AGPL-3.0. Оқу материалдары: CC BY-SA 4.0.',
+    ab_h: 'Мұны кім жасайды', founder: 'Әшірәлі-Дулат Көпберген', role: 'Негізін қалаушы және әзірлеуші', ab_p: 'FluentScore 2025 жылдың ақпанында Алматыда Speaking тренажёры ретінде басталды. Енді онда емтиханның төрт бөлімі де бар, ал 2026 жылдың желтоқсанынан бастап ол FluentScore Open ретінде ашық.', ab_link: 'Жоба тарихы және слайдтар',
+    ct_h: 'Бізге жазу', f_name: 'Аты', f_text: 'Хабарлама', f_send: 'Хатты ашу', f_note: 'Дайын хатпен поштаң ашылады.', city: 'Алматы',
+    legal: 'FluentScore IELTS емтиханының иелерімен байланысты емес: British Council, IDP және Cambridge University Press & Assessment. Listening мысалындағы дауыс синтезделген (Piper, VCTK корпусы, CC BY 4.0).',
+    news_h: 'Жаңалықтар', pres: 'Жоба слайдтары, 2025', video: 'Бірінші нұсқаның видеосы', prev: 'Артқа', next: 'Келесі'
+  }
+};
+// Strings that appear only from the script, in all three languages.
+const UI = {
+  ready: ['Готов записывать', 'Ready to record', 'Жазуға дайын'], live: ['Идёт запись', 'Recording', 'Жазылып жатыр'], take: ['Твоя запись', 'Your recording', 'Сенің жазбаң'],
+  go: ['Записать полминуты', 'Record half a minute', 'Жарты минут жазу'], stop: ['Стоп', 'Stop', 'Тоқтату'], again: ['Записать заново', 'Record again', 'Қайта жазу'], play: ['Послушать себя', 'Listen back', 'Өзіңді тыңдау'], pause: ['Пауза', 'Pause', 'Кідірту'],
+  denied: ['Нет доступа к микрофону. Разреши его в адресной строке.', 'No access to the microphone. Allow it in the address bar.', 'Микрофонға рұқсат жоқ. Мекенжай жолағында рұқсат бер.'],
+  missing: ['Микрофон не найден.', 'No microphone found.', 'Микрофон табылмады.'], unsupported: ['Этот браузер не умеет записывать звук.', 'This browser cannot record audio.', 'Бұл браузер дыбыс жаза алмайды.'],
+  silent: ['Звука почти нет. Проверь микрофон.', 'There is almost no sound. Check the microphone.', 'Дыбыс жоқтың қасы. Микрофонды тексер.'],
+  gapOk: ['Верно. Сначала он говорит «шесть», потом исправляется.', 'Right. First he says six, then he corrects himself.', 'Дұрыс. Алдымен «алты» дейді, кейін түзетеді.'], gapNo: ['Послушай ещё раз: он меняет решение.', 'Listen again: he changes his mind.', 'Қайта тыңда: ол шешімін өзгертеді.'],
+  fix0: ['Действие закончилось, нужно прошедшее время.', 'The action is finished, so use the past.', 'Әрекет аяқталған, өткен шақ керек.'], fix1: ['Деревьев много: there are.', 'There are many trees: there are.', 'Ағаш көп: there are.'], fix2: ['Everybody требует глагола в единственном числе.', 'Everybody takes a singular verb.', 'Everybody жекеше етістікті қажет етеді.']
+};
+const FIX = [['I grow up on', 'I grew up on'], ['there is old trees', 'there are old trees'], ['everybody come out', 'everybody comes out']];
+const CARDS = [
+  ['Describe a street you know very well.', ['where it is', 'what it looks like at different times of day', 'who you usually meet there'], 'and explain why this street means something to you.'],
+  ['Describe a time you fixed something yourself.', ['what was broken', 'how you found out what to do', 'how long it took'], 'and explain how you felt when it worked again.'],
+  ['Describe a meal you will remember for a long time.', ['where and when it happened', 'who was at the table', 'what you ate'], 'and explain why you still remember it.'],
+  ['Describe a sound that brings back a memory.', ['what the sound is', 'where you first heard it', 'how often you hear it now'], 'and explain what memory it brings back.']
+];
+const ICON = {
+  play: '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg>',
+  pause: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>',
+  sun: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM12 2.5V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></svg>',
+  moon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>'
 };
 
-// Инициализация слайдера
-document.addEventListener("DOMContentLoaded", function() {
-    // Слайдер презентации
-    const images = [
-        "./images/1.jpg",
-        "./images/2.jpg",
-        "./images/3.jpg",
-        "./images/4.jpg",
-        "./images/5.jpg",
-        "./images/6.jpg",
-        "./images/7.jpg",
-        "./images/8.jpg",
-        "./images/9.jpg",
-        "./images/10.jpg"
-    ];
-    
-    let currentIndex = 0;
-    const sliderImage = document.getElementById("sliderImage");
-    const prevBtn = document.getElementById("prevBtn");
-    const nextBtn = document.getElementById("nextBtn");
+const $ = (id) => document.getElementById(id);
+const all = (sel, root = document) => [...root.querySelectorAll(sel)];
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
+const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
-    function updateSlider() {
-        sliderImage.src = images[currentIndex];
-        sliderImage.alt = `Presentation slide ${currentIndex + 1}`;
+/* Language */
+const russian = {};
+all('[data-i18n]').forEach((el) => { russian[el.dataset.i18n] ??= el.textContent; });
+all('[data-i18n-label]').forEach((el) => { russian[el.dataset.i18nLabel] ??= el.getAttribute('aria-label'); });
+russian.title = document.title;
+let lang = 'ru';
+const ui = (key) => UI[key][{ ru: 0, en: 1, kk: 2 }[lang]];
+const repaint = [];
+
+function setLang(next) {
+  lang = ['ru', 'en', 'kk'].includes(next) ? next : 'ru';
+  const t = (key) => (lang === 'ru' ? russian[key] : TEXT[lang][key]) ?? russian[key];
+  document.documentElement.lang = lang;
+  all('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  all('[data-i18n-label]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nLabel)); });
+  const h1 = document.querySelector('h1');
+  document.title = document.body.dataset.page ? `${h1.textContent} · FluentScore` : t('title');
+  all('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  repaint.forEach((f) => f());
+  store.set('language', lang);
+}
+all('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+/* Header */
+const themeBtn = $('theme');
+const paintTheme = () => { themeBtn.innerHTML = document.documentElement.dataset.theme === 'dark' ? ICON.sun : ICON.moon; };
+themeBtn?.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  store.set('theme', next);
+  paintTheme();
+});
+if (themeBtn) paintTheme();
+const menu = (open) => { $('nav').classList.toggle('open', open); $('burger').setAttribute('aria-expanded', String(open)); };
+$('burger')?.addEventListener('click', () => menu(!$('nav').classList.contains('open')));
+all('#nav a').forEach((a) => a.addEventListener('click', () => menu(false)));
+all('[data-app]').forEach((a) => { if (APP_URL) { a.href = APP_URL; a.hidden = false; } });
+if ($('year')) $('year').textContent = String(new Date().getFullYear());
+
+/* Recorder: everything stays in the browser */
+if ($('rec')) recorder();
+function recorder() {
+  const LIMIT = 30, RATE = 20, SILENCE = 0.06;
+  const audio = $('recAudio'), canvas = $('wave');
+  let state = 'ready', card = Math.floor(Math.random() * CARDS.length), levels = [], seconds = 0, problem = null;
+  let stream = null, ctx = null, media = null, timer = null, url = '';
+
+  function drawCard() {
+    const [task, points, last] = CARDS[card];
+    const el = $('cue');
+    el.replaceChildren();
+    const add = (tag, text, parent = el) => { const n = document.createElement(tag); n.textContent = text; parent.append(n); return n; };
+    add('b', task);
+    add('span', 'You should say:');
+    const ul = add('ul', '');
+    points.forEach((p) => add('li', p, ul));
+    add('span', last);
+  }
+  function paint() {
+    $('recState').textContent = ui(state === 'rec' ? 'live' : state === 'done' ? 'take' : 'ready');
+    $('recState').className = state === 'rec' ? 'live' : '';
+    $('recGo').textContent = ui(state === 'rec' ? 'stop' : state === 'done' ? 'again' : 'go');
+    $('recPlay').hidden = state !== 'done';
+    $('recPlay').textContent = ui(audio.paused ? 'play' : 'pause');
+    $('recCard').hidden = state === 'rec';
+    $('trace').classList.toggle('done', state === 'done');
+    const m = state === 'done' ? measure() : null;
+    $('facts').hidden = !m;
+    if (m) { $('fShare').textContent = m.share + '%'; $('fPauses').textContent = m.pauses; }
+    const warn = problem || (state === 'done' && !m ? 'silent' : null);
+    $('recWarn').hidden = !warn;
+    if (warn) $('recWarn').textContent = ui(warn);
+    time();
+  }
+  const time = () => { $('recTime').textContent = state === 'rec' ? clock(seconds) : state === 'done' ? clock(audio.paused && !audio.currentTime ? seconds : Math.min(audio.currentTime, seconds)) : clock(LIMIT); };
+  function measure() {
+    const first = levels.findIndex((v) => v > SILENCE);
+    if (first < 0) return null;
+    const last = levels.length - 1 - [...levels].reverse().findIndex((v) => v > SILENCE);
+    let voiced = 0, run = 0, pauses = 0;
+    for (let i = first; i <= last; i++) { if (levels[i] > SILENCE) { voiced++; if (run >= RATE) pauses++; run = 0; } else run++; }
+    return { share: Math.round((voiced / levels.length) * 100), pauses };
+  }
+  function draw() {
+    const r = devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight, g = canvas.getContext('2d');
+    if (!w) return;
+    canvas.width = Math.round(w * r); canvas.height = Math.round(h * r);
+    g.setTransform(r, 0, 0, r, 0, 0);
+    const n = Math.floor(w / 5), k = state === 'done' && seconds ? audio.currentTime / seconds : 0;
+    for (let i = 0; i < n; i++) {
+      let v = 0;
+      if (state === 'done') for (let j = Math.floor(i / n * levels.length), e = Math.max(j + 1, Math.floor((i + 1) / n * levels.length)); j < e; j++) v = Math.max(v, levels[j] ?? 0);
+      else v = levels[levels.length - n + i] ?? 0;
+      const half = Math.max(1, v * (h / 2 - 4));
+      g.fillStyle = state === 'done' ? (i / n <= k ? '#f0b429' : '#5b7590') : v ? '#f0b429' : '#5b7590';
+      g.fillRect(i * 5, h / 2 - half, 3, half * 2);
     }
+  }
+  async function start() {
+    problem = null;
+    audio.pause();
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') { problem = 'unsupported'; state = 'ready'; paint(); return; }
+    $('recGo').disabled = true;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { problem = e.name === 'NotFoundError' ? 'missing' : 'denied'; state = 'ready'; levels = []; paint(); draw(); return; } finally { $('recGo').disabled = false; }
+    ctx = new AudioContext();
+    const node = ctx.createAnalyser(), buf = new Float32Array(1024), chunks = [];
+    node.fftSize = 1024;
+    ctx.createMediaStreamSource(stream).connect(node);
+    media = new MediaRecorder(stream);
+    media.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+    media.onstop = () => {
+      if (url) URL.revokeObjectURL(url);
+      url = URL.createObjectURL(new Blob(chunks, { type: media.mimeType || 'audio/webm' }));
+      audio.src = url;
+      state = 'done';
+      paint(); draw();
+    };
+    levels = []; seconds = 0; state = 'rec';
+    media.start();
+    const t0 = performance.now();
+    timer = setInterval(() => {
+      node.getFloatTimeDomainData(buf);
+      levels.push(Math.min(1, Math.sqrt(buf.reduce((s, v) => s + v * v, 0) / buf.length) * 5));
+      seconds = Math.min(LIMIT, (performance.now() - t0) / 1000);
+      time(); draw();
+      if (seconds >= LIMIT) stop();
+    }, 1000 / RATE);
+    paint();
+  }
+  function stop() {
+    clearInterval(timer);
+    if (media?.state === 'recording') media.stop();
+    stream?.getTracks().forEach((t) => t.stop());
+    ctx?.close().catch(() => {});
+  }
+  $('recGo').addEventListener('click', () => (state === 'rec' ? stop() : start()));
+  $('recPlay').addEventListener('click', () => (audio.paused ? audio.play().catch(() => {}) : audio.pause()));
+  for (const e of ['play', 'pause', 'ended']) audio.addEventListener(e, () => { paint(); draw(); });
+  audio.addEventListener('timeupdate', () => { time(); draw(); });
+  // Recorded WebM has no duration until the player is pushed past the end once.
+  audio.addEventListener('loadedmetadata', () => { if (!Number.isFinite(audio.duration)) { audio.addEventListener('timeupdate', () => { audio.currentTime = 0; }, { once: true }); audio.currentTime = 1e7; } });
+  canvas.addEventListener('click', (e) => { if (state !== 'done') return; const b = canvas.getBoundingClientRect(); audio.currentTime = Math.min(seconds - 0.05, Math.max(0, (e.clientX - b.left) / b.width * seconds)); });
+  $('recCard').addEventListener('click', () => { $('cue').classList.add('turn'); setTimeout(() => { card = (card + 1) % CARDS.length; drawCard(); $('cue').classList.remove('turn'); }, 150); });
+  new ResizeObserver(draw).observe(canvas);
+  drawCard();
+  repaint.push(paint);
+}
 
-    prevBtn.addEventListener("click", function() {
-        currentIndex = (currentIndex === 0) ? images.length - 1 : currentIndex - 1;
-        updateSlider();
-    });
+/* Try it */
+const tabs = all('[role=tab]');
+function openTab(tab, focus) {
+  tabs.forEach((t) => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; $(t.getAttribute('aria-controls')).hidden = !on; });
+  $('sample')?.pause();
+  if (focus) tab.focus();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => openTab(t));
+  t.addEventListener('keydown', (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); openTab(tabs[(i + d + tabs.length) % tabs.length], true); } });
+});
+all('[data-choice], [data-spot]').forEach((box) => {
+  const right = Number(box.dataset.choice ?? box.dataset.spot), list = all('button', box), why = box.querySelector('.why');
+  list.forEach((b, i) => b.addEventListener('click', () => {
+    list.forEach((x, k) => { x.disabled = true; x.classList.toggle('right', k === right); x.classList.toggle('wrong', k === i && i !== right); });
+    why.classList.add(i === right ? 'good' : 'no');
+    why.hidden = false;
+  }));
+});
+if ($('sample')) {
+  const a = $('sample'), b = $('play');
+  const paint = () => { b.innerHTML = a.paused ? ICON.play : ICON.pause; };
+  b.addEventListener('click', () => (a.paused ? a.play().catch(() => {}) : a.pause()));
+  for (const e of ['play', 'pause', 'ended']) a.addEventListener(e, paint);
+  a.addEventListener('timeupdate', () => { $('playAt').style.width = a.duration ? a.currentTime / a.duration * 100 + '%' : '0'; $('playTime').textContent = clock(a.currentTime); });
+  paint();
+  const form = $('gap'), why = form.querySelector('.why');
+  let last = null;
+  const show = () => { why.hidden = last === null; why.className = 'why ' + (last ? 'good' : 'no'); if (last !== null) why.textContent = ui(last ? 'gapOk' : 'gapNo'); };
+  form.addEventListener('submit', (e) => { e.preventDefault(); const v = form.querySelector('input').value.trim().toLowerCase(); if (!v) return; last = ['5', 'five', '5 days', 'five days'].includes(v); show(); });
+  repaint.push(show);
+}
 
-    nextBtn.addEventListener("click", function() {
-        currentIndex = (currentIndex === images.length - 1) ? 0 : currentIndex + 1;
-        updateSlider();
-    });
+/* Screens of the app */
+if ($('shot')) {
+  const buttons = all('#list button');
+  let current = 'speaking';
+  const show = () => { const b = buttons.find((x) => x.dataset.shot === current); $('shot').src = `images/app/${lang}/${current}.webp`; $('shot').alt = b.querySelector('b').textContent; };
+  buttons.forEach((b) => {
+    b.addEventListener('click', () => { current = b.dataset.shot; buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); show(); });
+    b.addEventListener('pointerenter', () => { new Image().src = `images/app/${lang}/${b.dataset.shot}.webp`; }, { once: true });
+  });
+  repaint.push(show);
+}
 
-    // Мобильное меню
-    document.addEventListener("DOMContentLoaded", function() {
-        const menuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
+/* Sample analysis */
+if ($('say')) {
+  const buttons = all('#say button');
+  let current = 0;
+  const show = () => {
+    buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === current)));
+    const p = document.createElement('p'), s = document.createElement('s'), strong = document.createElement('strong'), why = document.createElement('p');
+    s.textContent = FIX[current][0]; strong.textContent = FIX[current][1]; s.lang = strong.lang = 'en';
+    p.append(s, ' → ', strong);
+    why.textContent = ui('fix' + current);
+    $('fix').replaceChildren(p, why);
+  };
+  buttons.forEach((b, i) => b.addEventListener('click', () => { current = i; show(); }));
+  repaint.push(show);
+}
 
-        menuBtn.addEventListener('click', function() {
-            navLinks.classList.toggle('active');
-        });
-
-        // Закрытие меню при клике на ссылку
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', function() {
-                navLinks.classList.remove('active');
-            });
-        });
-    });
-
-    // Закрытие меню при клике на ссылку
-    document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', function() {
-            navLinks.classList.remove('active');
-        });
-    });
-
-    // Плавная прокрутка
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            
-            const targetElement = document.querySelector(targetId);
-            if (targetElement) {
-                window.scrollTo({
-                    top: targetElement.offsetTop - 80,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
+/* Letter */
+$('mail')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  location.href = `mailto:dulatkopbergen@gmail.com?subject=${encodeURIComponent('FluentScore: ' + f.get('name'))}&body=${encodeURIComponent(f.get('text'))}`;
 });
 
-// Смена языка
-function changeLanguage(lang) {
-    // Обновляем контент страницы
-    document.getElementById("title").innerText = translations[lang]["title"];
-    document.getElementById("subtitle").innerText = translations[lang]["subtitle"];
-    document.getElementById("features-title").innerText = translations[lang]["features-title"];
-    document.getElementById("how-it-works-title").innerText = translations[lang]["how-it-works-title"];
-    document.getElementById("about-project-title").innerText = translations[lang]["about-project-title"];
-    document.getElementById("pricing-title").innerText = translations[lang]["pricing-title"];
-    document.getElementById("team-title").innerText = translations[lang]["team-title"];
-    document.getElementById("contact-title").innerText = translations[lang]["contact-title"];
-    document.getElementById("footer-text").innerHTML = translations[lang]["footer-text"];
-    document.getElementById("1i").innerHTML = translations[lang]["1i"];
-    document.getElementById("2i").innerHTML = translations[lang]["2i"];
-    document.getElementById("3i").innerHTML = translations[lang]["3i"];
-    document.getElementById("4i").innerHTML = translations[lang]["4i"];
-    document.getElementById("5i").innerHTML = translations[lang]["5i"];
-    document.getElementById("6i").innerHTML = translations[lang]["6i"];
-    document.getElementById("1j").innerHTML = translations[lang]["1j"];
-    document.getElementById("2j").innerHTML = translations[lang]["2j"];
-    document.getElementById("3j").innerHTML = translations[lang]["3j"];
-    document.getElementById("4j").innerHTML = translations[lang]["4j"];
-    document.getElementById("5j").innerHTML = translations[lang]["5j"];
-    document.getElementById("6j").innerHTML = translations[lang]["6j"];
-    document.getElementById("1p").innerHTML = translations[lang]["1p"];
-    document.getElementById("2p").innerHTML = translations[lang]["2p"];
-    document.getElementById("3p").innerHTML = translations[lang]["3p"];
-    document.getElementById("4p").innerHTML = translations[lang]["4p"];
-    document.getElementById("5p").innerHTML = translations[lang]["5p"];
-    document.getElementById("6p").innerHTML = translations[lang]["6p"];
-    document.getElementById("7p").innerHTML = translations[lang]["7p"];
-    document.getElementById("8p").innerHTML = translations[lang]["8p"];
-    document.getElementById("9p").innerHTML = translations[lang]["9p"];
-    document.getElementById("10p").innerHTML = translations[lang]["10p"];
-    document.getElementById("11p").innerHTML = translations[lang]["11p"];
-    document.getElementById("12p").innerHTML = translations[lang]["12p"];
-    document.getElementById("13p").innerHTML = translations[lang]["13p"];
-    document.getElementById("14p").innerHTML = translations[lang]["14p"];
-    document.getElementById("15p").innerHTML = translations[lang]["15p"];
-    document.getElementById("16p").innerHTML = translations[lang]["16p"];
-    document.getElementById("17p").innerHTML = translations[lang]["17p"];
-    document.getElementById("18p").innerHTML = translations[lang]["18p"];
-    document.getElementById("19p").innerHTML = translations[lang]["19p"];
-    document.getElementById("20p").innerHTML = translations[lang]["20p"];
-    document.getElementById("21p").innerHTML = translations[lang]["21p"];
-    document.getElementById("22p").innerHTML = translations[lang]["22p"];
-    document.getElementById("3b").innerHTML = translations[lang]["3b"];
-    document.getElementById("4b").innerHTML = translations[lang]["4b"];
-    document.getElementById("1m").innerHTML = translations[lang]["1m"];
-    document.getElementById("2m").innerHTML = translations[lang]["2m"];
-    document.getElementById("6m").innerHTML = translations[lang]["6m"];
-    document.getElementById("1a").innerHTML = translations[lang]["1a"];
-    document.getElementById("2a").innerHTML = translations[lang]["2a"];
-    document.getElementById("3a").innerHTML = translations[lang]["3a"];
-    document.getElementById("4a").innerHTML = translations[lang]["4a"];
-    document.getElementById("5a").innerHTML = translations[lang]["5a"];
-    document.getElementById("6a").innerHTML = translations[lang]["6a"];
-    document.getElementById("7a").innerHTML = translations[lang]["7a"];
-    document.getElementById("8a").innerHTML = translations[lang]["8a"];
-    document.getElementById("9a").innerHTML = translations[lang]["9a"];
-    document.getElementById("10a").innerHTML = translations[lang]["10a"];
-    document.getElementById("hero-badge").innerText = translations[lang]["hero-badge"];
-    document.getElementById("stat-accuracy").innerText = translations[lang]["stat-accuracy"];
-    document.getElementById("stat-speed").innerText = translations[lang]["stat-speed"];
-    document.getElementById("stat-availability").innerText = translations[lang]["stat-availability"];
-    document.getElementById("features-eyebrow").innerText = translations[lang]["features-eyebrow"];
-    document.getElementById("features-desc").innerText = translations[lang]["features-desc"];
-    document.getElementById("hiw-eyebrow").innerText = translations[lang]["hiw-eyebrow"];
-    document.getElementById("hiw-desc").innerText = translations[lang]["hiw-desc"];
-    document.getElementById("about-eyebrow").innerText = translations[lang]["about-eyebrow"];
-    document.getElementById("about-desc").innerText = translations[lang]["about-desc"];
-    document.getElementById("pricing-eyebrow").innerText = translations[lang]["pricing-eyebrow"];
-    document.getElementById("pricing-desc").innerText = translations[lang]["pricing-desc"];
-    document.getElementById("team-eyebrow").innerText = translations[lang]["team-eyebrow"];
-    document.getElementById("team-desc").innerText = translations[lang]["team-desc"];
-    document.getElementById("contact-eyebrow").innerText = translations[lang]["contact-eyebrow"];
-    document.getElementById("contact-desc").innerText = translations[lang]["contact-desc"];
-    document.getElementById("footer-desc").innerText = translations[lang]["footer-desc"];
-    document.querySelector('.cta-secondary').innerText = translations[lang]["cta-secondary"]; // если ещё не добавили
-
-
-    
-    // Обновляем навигацию
-    document.querySelectorAll('.nav-links a').forEach((link, index) => {
-        switch(index) {
-            case 0: link.innerText = translations[lang]["nav-home"]; break;
-            case 1: link.innerText = translations[lang]["nav-features"]; break;
-            case 2: link.innerText = translations[lang]["nav-how-it-works"]; break;
-            case 3: link.innerText = translations[lang]["nav-pricing"]; break;
-            case 4: link.innerText = translations[lang]["nav-about"]; break;
-            case 5: link.innerText = translations[lang]["nav-team"]; break;
-            case 6: link.innerText = translations[lang]["nav-contact"]; break;
-            case 7: link.innerText = translations[lang]["nav-news"]; break;
-        }
-    });
-    
-    // Обновляем кнопку CTA
-    document.querySelector('.cta-button').innerText = translations[lang]["cta-button"];
-    document.querySelector('.cta-secondary').innerText = translations[lang]["cta-secondary"];
+/* Slides on the news page */
+if ($('slide')) {
+  let i = 1;
+  const show = () => { $('slide').src = `images/slides/${i}.webp`; $('slide').alt = `${i} / 10`; $('slideNo').textContent = `${i} / 10`; };
+  $('prev').addEventListener('click', () => { i = i === 1 ? 10 : i - 1; show(); });
+  $('next').addEventListener('click', () => { i = i === 10 ? 1 : i + 1; show(); });
 }
+
+setLang(store.get('language') || (['kk', 'en', 'ru'].find((l) => navigator.language.startsWith(l)) ?? 'ru'));
